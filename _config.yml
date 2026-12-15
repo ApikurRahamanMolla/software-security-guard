@@ -1,0 +1,14 @@
+title: "Software Security Guard: Free Pre-Launch Security Audit Checklist & AI Skill"
+description: "Free open-source security audit checklist and AI agent skill for web apps, APIs, Supabase, Firebase and vibe-coded apps. OWASP aligned. Works with Claude, Cursor, Codex, Copilot and ChatGPT."
+url: "https://apikurrahamanmolla.github.io"
+baseurl: "/software-security-guard"
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+include: [llms.txt]
+exclude: [skills/software-security-guard/scripts]

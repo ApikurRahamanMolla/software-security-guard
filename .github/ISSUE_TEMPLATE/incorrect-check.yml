@@ -1,0 +1,21 @@
+name: Incorrect or outdated check
+description: A check is wrong, outdated or could give unsafe advice
+labels: [correction]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File and section
+      placeholder: references/05-web-api.md > CORS
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested correction and source

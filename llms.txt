@@ -1,0 +1,14 @@
+# Software Security Guard
+
+> Free, open-source (MIT) pre-launch security audit checklist and AI agent skill for web apps, APIs, SaaS, Supabase/Firebase apps, AI apps and mobile/desktop apps. Works with Claude Code, Claude.ai, Cursor, Codex, Copilot, Windsurf, Lovable, Bolt, Replit and ChatGPT. Aligned with OWASP Top 10, ASVS 5.0, API Security Top 10, LLM Top 10 and CWE Top 25. Uses only free tools.
+
+Key facts:
+- 7-phase audit: scope, architecture map, automated scan, manual review, remediation plan, fix and verify, report with GO/NO-GO release gate.
+- Every finding requires file and line, evidence, impact, fix, regression test and status. No invented findings; secret values never printed.
+- Covers access control, IDOR, JWT, OAuth, MFA, secrets and Supabase service_role keys, encryption, SQL/NoSQL injection, XSS, SSRF, CORS, CSRF, security headers, rate limiting, payment and webhook verification, coupon race conditions, Supabase RLS, Firebase rules, prompt injection, dependency and CI/CD security, DNS and email auth, logging, backups, India DPDP Act, GDPR, PCI scope, mobile (MASVS) and Electron.
+
+## Docs
+- [README](https://github.com/ApikurRahamanMolla/software-security-guard/blob/main/README.md): overview, install, FAQ
+- [SKILL.md](https://github.com/ApikurRahamanMolla/software-security-guard/blob/main/skills/software-security-guard/SKILL.md): workflow, severity rubric, release gate
+- [References](https://github.com/ApikurRahamanMolla/software-security-guard/tree/main/skills/software-security-guard/references): 13 domain checklists
+- [Master prompt](https://github.com/ApikurRahamanMolla/software-security-guard/blob/main/prompts/master-audit-prompt.md): copy-paste prompt for any AI coding tool
